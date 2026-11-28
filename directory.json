@@ -1,0 +1,18 @@
+[
+  {
+    "id": "context7",
+    "name": "Context7",
+    "type": "mcp",
+    "description": "Up-to-date library docs for AI coding tools",
+    "tags": ["docs", "coding"],
+    "install": "Add the remote MCP URL in your tool's connector settings"
+  },
+  {
+    "id": "welvox-studio-ai",
+    "name": "Welvox Studio AI",
+    "type": "skill",
+    "description": "59 FFmpeg video effects with JSON production plans",
+    "tags": ["video", "ffmpeg"],
+    "install": "https://github.com/piyush2707/welvox-studio-ai"
+  }
+]
