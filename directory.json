@@ -1,18 +1,18 @@
 [
-  {
-    "id": "context7",
-    "name": "Context7",
-    "type": "mcp",
-    "description": "Up-to-date library docs for AI coding tools",
-    "tags": ["docs", "coding"],
-    "install": "Add the remote MCP URL in your tool's connector settings"
-  },
-  {
-    "id": "welvox-studio-ai",
-    "name": "Welvox Studio AI",
-    "type": "skill",
-    "description": "59 FFmpeg video effects with JSON production plans",
-    "tags": ["video", "ffmpeg"],
-    "install": "https://github.com/piyush2707/welvox-studio-ai"
-  }
+{"id":"context7","name":"Context7","type":"mcp","description":"Up-to-date library docs for AI coding tools","tags":["docs","coding"],"install":"https://github.com/upstash/context7"},
+{"id":"github-mcp","name":"GitHub MCP Server","type":"mcp","description":"Work with repos, issues and pull requests from your AI tool","tags":["github","coding"],"install":"https://github.com/github/github-mcp-server"},
+{"id":"playwright-mcp","name":"Playwright MCP","type":"mcp","description":"Lets AI control a browser to test and automate websites","tags":["browser","testing","automation"],"install":"https://github.com/microsoft/playwright-mcp"},
+{"id":"chrome-devtools-mcp","name":"Chrome DevTools MCP","type":"mcp","description":"Debug and inspect live pages with Chrome DevTools","tags":["browser","debugging","coding"],"install":"https://github.com/ChromeDevTools/chrome-devtools-mcp"},
+{"id":"mcp-reference-servers","name":"MCP Reference Servers","type":"mcp","description":"Official example servers such as filesystem, fetch, memory and git","tags":["files","web","memory","starter"],"install":"https://github.com/modelcontextprotocol/servers"},
+{"id":"mcp-inspector","name":"MCP Inspector","type":"tool","description":"Test and debug your own MCP server locally","tags":["mcp","testing","developer"],"install":"https://github.com/modelcontextprotocol/inspector"},
+{"id":"fastmcp","name":"FastMCP","type":"framework","description":"Python framework for building MCP servers quickly","tags":["mcp","python","developer"],"install":"https://github.com/PrefectHQ/fastmcp"},
+{"id":"firecrawl-mcp","name":"Firecrawl MCP","type":"mcp","description":"Scrape and crawl websites into clean data for AI","tags":["web","scraping","research"],"install":"https://github.com/firecrawl/firecrawl-mcp-server"},
+{"id":"supabase-mcp","name":"Supabase MCP","type":"mcp","description":"Manage Supabase databases and projects from your AI tool","tags":["database","backend"],"install":"https://github.com/supabase-community/supabase-mcp"},
+{"id":"n8n-mcp","name":"n8n-MCP","type":"mcp","description":"Helps AI build and understand n8n workflows","tags":["automation","n8n","workflows"],"install":"https://github.com/czlonkowski/n8n-mcp"},
+{"id":"notion-mcp","name":"Notion MCP Server","type":"mcp","description":"Read and edit Notion pages and databases","tags":["notes","productivity"],"install":"https://github.com/makenotion/notion-mcp-server"},
+{"id":"sentry-mcp","name":"Sentry MCP","type":"mcp","description":"Pull error and performance data into your AI tool","tags":["debugging","monitoring"],"install":"https://github.com/getsentry/sentry-mcp"},
+{"id":"stripe-agent-toolkit","name":"Stripe Agent Toolkit","type":"mcp","description":"Let AI work with Stripe payments, customers and invoices","tags":["payments","invoices"],"install":"https://github.com/stripe/agent-toolkit"},
+{"id":"anthropic-skills","name":"Anthropic Skills","type":"skill","description":"Official example agent skills for Claude","tags":["skills","claude"],"install":"https://github.com/anthropics/skills"},
+{"id":"superpowers","name":"Superpowers","type":"skill","description":"Skills library for Claude Code: TDD, debugging, collaboration patterns","tags":["skills","coding","claude-code"],"install":"https://github.com/obra/superpowers"},
+{"id":"welvox-studio-ai","name":"Welvox Studio AI","type":"skill","description":"59 FFmpeg video effects with JSON production plans","tags":["video","ffmpeg"],"install":"https://github.com/piyush2707/welvox-studio-ai"}
 ]
