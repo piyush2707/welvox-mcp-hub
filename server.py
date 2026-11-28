@@ -1,12 +1,21 @@
 import json
 from pathlib import Path
+
 from fastmcp import FastMCP
+from starlette.responses import PlainTextResponse
 
 mcp = FastMCP("Welvox MCP Hub")
 DB = Path(__file__).parent / "directory.json"
 
+
 def load():
     return json.loads(DB.read_text())
+
+
+@mcp.custom_route("/health", methods=["GET"])
+async def health(request):
+    return PlainTextResponse("ok")
+
 
 @mcp.tool
 def search_tools(query: str) -> list[dict]:
@@ -21,6 +30,7 @@ def search_tools(query: str) -> list[dict]:
     scored.sort(key=lambda x: -x[0])
     return [t for _, t in scored[:5]]
 
+
 @mcp.tool
 def get_tool(id: str) -> dict:
     """Get full details and install steps for one tool by id."""
@@ -28,6 +38,7 @@ def get_tool(id: str) -> dict:
         if t["id"] == id:
             return t
     return {"error": "not found"}
+
 
 if __name__ == "__main__":
     mcp.run(transport="http", host="0.0.0.0", port=8000)
