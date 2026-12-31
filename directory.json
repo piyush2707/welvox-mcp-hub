@@ -1,4 +1,5 @@
 [
+{"id":"altworthy","name":"Altworthy","type":"mcp","description":"Find alternatives to Big Tech apps and compare ownership, prices and licenses with dated sources.","tags":["software","alternatives","research"],"install":"https://altworthy.com/agents"},
 {"id":"context7","name":"Context7","type":"mcp","description":"Up-to-date library docs for AI coding tools","tags":["docs","coding"],"install":"https://github.com/upstash/context7"},
 {"id":"github-mcp","name":"GitHub MCP Server","type":"mcp","description":"Work with repos, issues and pull requests from your AI tool","tags":["github","coding"],"install":"https://github.com/github/github-mcp-server"},
 {"id":"playwright-mcp","name":"Playwright MCP","type":"mcp","description":"Lets AI control a browser to test and automate websites","tags":["browser","testing","automation"],"install":"https://github.com/microsoft/playwright-mcp"},
